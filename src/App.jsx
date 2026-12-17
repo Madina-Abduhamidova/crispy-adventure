@@ -1,7 +1,7 @@
 import React from "react";
 import { useState } from "react";
 import { users as data } from "./data/users";
-import Table from "./components/table";
+import Table from "./components/Table";
 import UserModal from "./components/UserModal";
 import Button from "./components/Button";
 
