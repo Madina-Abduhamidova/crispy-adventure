@@ -1,0 +1,58 @@
+export const users = [
+  {
+    id: 1,
+    name: "Azizbek",
+    lastname: "Karimov",
+    job: "Frontend Developer",
+    age: 25,
+  },
+  {
+    id: 2,
+    name: "Madina",
+    lastname: "Rustamova",
+    job: "UI/UX Designer",
+    age: 23,
+  },
+  {
+    id: 3,
+    name: "Jasur",
+    lastname: "Toshmatov",
+    job: "Backend Developer",
+    age: 28,
+  },
+  {
+    id: 4,
+    name: "Nilufar",
+    lastname: "Aliyeva",
+    job: "Product Manager",
+    age: 27,
+  },
+  {
+    id: 5,
+    name: "Sardor",
+    lastname: "Baxtiyorov",
+    job: "Full-Stack Developer",
+    age: 26,
+  },
+  {
+    id: 6,
+    name: "Zarina",
+    lastname: "Qodirova",
+    job: "QA Engineer",
+    age: 24,
+  },
+  {
+    id: 7,
+    name: "Bobur",
+    lastname: "Yo'ldoshev",
+    job: "DevOps Engineer",
+    age: 30,
+  },
+  {
+    id: 8,
+    name: "Kamola",
+    lastname: "Ismoilova",
+    job: "Mobile Developer",
+    age: 22,
+  },
+];
