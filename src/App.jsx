@@ -11,7 +11,6 @@ function App() {
   function onDelete(id) {
     let Newusers = users.filter((user) => user.id !== id);
     setUsers(Newusers);
-    console.log(Newusers);
   }
   function addUser() {
     SetShowModal(true);

@@ -10,12 +10,7 @@ function Tablemap({ user, onDelete }) {
       <td className="table-cell table-cell--age">{user.age}</td>
       <td className="table-cell table-cell--job">{user.job}</td>
       <td className="table-cell table-cell--actions">
-        <button
-          onClick={() => {
-            onDelete(user.id);
-          }}
-          className="btn btn--delete"
-        >
+        <button onClick={() => onDelete(user.id)} className="btn btn--delete">
           delete
         </button>
         <button className="btn btn--update">update</button>

@@ -15,7 +15,10 @@ function Table({ users, onEdit, onDelete }) {
         </tr>
       </thead>
       <tbody className="users-table__body">
-        {users && users.map((user) => <Tablemap key={user.id} user={user} />)}
+        {users &&
+          users.map((user) => (
+            <Tablemap key={user.id} user={user} onDelete={onDelete} />
+          ))}
       </tbody>
     </table>
   );
