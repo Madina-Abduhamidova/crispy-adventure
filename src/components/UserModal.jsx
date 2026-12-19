@@ -1,13 +1,28 @@
 import React from "react";
+import { users } from "../data/users";
 
-function UserModal({ hideModal }) {
+function UserModal({ hideModal, AddUser }) {
+  function formSubmit(e) {
+    e.preventDefault();
+
+    let formData = new FormData(e.target);
+
+    let newUser = {
+      id: users.length === 0 ? 1 : users.at(-1).id + 1,
+      name: formData.get("name"),
+      lastname: formData.get("lastname"),
+      job: formData.get("job"),
+      age: formData.get("age"),
+    };
+    AddUser(newUser);
+    e.target.reset;
+    hideModal();
+  }
+
   return (
     <div>
-      <div onClick={() => hideModal()} className="modal-backdrop">
-        <div
-          onClick={(stop) => stop.stopPropagation()}
-          className="modal-window"
-        >
+      <div className="modal-backdrop">
+        <div className="modal-window">
           <div className="modal-header">
             <h2 className="modal-title">Add User</h2>
             <button
@@ -19,7 +34,7 @@ function UserModal({ hideModal }) {
             </button>
           </div>
 
-          <form className="user-form">
+          <form onSubmit={formSubmit} className="user-form">
             <div className="user-form__grid">
               <div className="form-group">
                 <label className="form-label" htmlFor="name">

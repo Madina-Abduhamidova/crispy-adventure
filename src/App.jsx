@@ -18,14 +18,16 @@ function App() {
   function hideModal() {
     SetShowModal(false);
   }
-
+  function AddUser(newUser) {
+    setUsers([...users, newUser]);
+  }
   return (
     <div className="app">
       <h1 className="app__title">users table</h1>
       <Button addUser={addUser} />
       <Table users={users} onDelete={onDelete} />
 
-      {showModal && <UserModal hideModal={hideModal} />}
+      {showModal && <UserModal hideModal={hideModal} AddUser={AddUser} />}
     </div>
   );
 }

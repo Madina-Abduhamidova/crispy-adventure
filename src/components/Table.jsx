@@ -1,7 +1,7 @@
 import React from "react";
 import Tablemap from "./Tablemap";
 
-function Table({ users, onEdit, onDelete }) {
+function Table({ users, onDelete }) {
   return (
     <table className="users-table">
       <thead className="users-table__head">
